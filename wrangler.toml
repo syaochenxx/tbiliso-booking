@@ -1,0 +1,13 @@
+name = "tbiliso-booking"
+main = "src/index.js"
+compatibility_date = "2026-12-08"
+
+workers_dev = true
+preview_urls = false
+
+[[kv_namespaces]]
+binding = "BOOKINGS"
+id = "5f7eba7d286c41bab5a6eb306b106477"
+
+[vars]
+ALLOWED_ORIGIN = "https://syaochenxx.github.io"
